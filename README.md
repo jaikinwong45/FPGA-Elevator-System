@@ -1,6 +1,7 @@
 # Three-Floor Automated Elevator System
 
 **McMaster University | Automation Technology Engineering | Fall 2026**
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/50d5ff6e-47a1-45eb-b279-3be395117627" />
 
 ## Project Overview
 
